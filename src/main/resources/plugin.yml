@@ -1,0 +1,4 @@
+name: ArmoredElytra
+version: '1.0-SNAPSHOT'
+main: org.FabTheDev.betterarmor.BetterArmor
+api-version: '1.21'
